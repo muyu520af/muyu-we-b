@@ -3,12 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>木鱼的个人网站</title>
+  <title>新年快乐！</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="lantern lantern-left" aria-hidden="true">
+    <span class="lantern-line"></span>
+    <span class="lantern-body">福</span>
+  </div>
+  <div class="lantern lantern-right" aria-hidden="true">
+    <span class="lantern-line"></span>
+    <span class="lantern-body">春</span>
+  </div>
+  <aside class="couplet couplet-left" aria-label="春联">
+    <span>喜</span><span>气</span><span>盈</span><span>门</span><span>迎</span><span>新</span><span>岁</span>
+  </aside>
+  <aside class="couplet couplet-right" aria-label="春联">
+    <span>瑞</span><span>雪</span><span>兆</span><span>丰</span><span>庆</span><span>佳</span><span>年</span>
+  </aside>
+  <div class="horizontal-scroll" aria-hidden="true">福满人间</div>
   <main class="card">
-    <h1>你好，我是木鱼的第一个网站</h1>
+    <h1>木鱼给你拜年啦！</h1>
     <p>这是木鱼用 VS Code + GitHub Pages 搭建的网站。</p>
     <button id="btn">点我一下</button>
     <p id="msg"></p>
